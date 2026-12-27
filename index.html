@@ -110,7 +110,7 @@ button { touch-action: manipulation; }
       <div><dt>Angriff</dt><dd>+3</dd></div>
       <div><dt>Initiative</dt><dd>+1</dd></div>
       <div><dt>Bewegung</dt><dd>9 m</dd></div>
-      <div><dt>Passive Wahrn.</dt><dd>14</dd></div>
+      <div><dt>Passive Wahrn.</dt><dd>15</dd></div>
     </dl>
     <button id="undo" type="button">Rückgängig</button>
   </header>
@@ -233,7 +233,7 @@ const SKILLS = [
   ['Weisheit 14', 2, [['Wahrnehmung', 4, 'Etwas sehen, hören oder riechen', 1], ['Motiv erkennen', 3, 'Merken, ob jemand lügt'], ['Heilkunde', 3, 'Sterbende stabilisieren, Krankheiten erkennen'], ['Mit Tieren umgehen', 3, 'Tiere beruhigen und lenken'], ['Überlebenskunst', 3, 'Spuren lesen, Nahrung finden']]],
   ['Geschicklichkeit 12', 1, [['Akrobatik', 2, 'Balancieren, Saltos, sich befreien'], ['Fingerfertigkeit', 2, 'Taschendiebstahl, Tricks mit den Händen'], ['Heimlichkeit', 2, 'Schleichen und verstecken']]],
   ['Intelligenz 13', 1, [['Arkane Kunde', 2, 'Wissen über Magie'], ['Geschichte', 2, 'Wissen über früher'], ['Nachforschungen', 2, 'Hinweise finden und kombinieren'], ['Naturkunde', 2, 'Pflanzen, Tiere, Wetter'], ['Religion', 2, 'Götter, Rituale, Symbole']]],
-  ['Stärke 11', 0, [['Athletik', 1, 'Klettern, springen, schwimmen']]],
+  ['Stärke 11', 0, [['Athletik', -1, 'Klettern, springen, schwimmen']]],
   ['Rettungswürfe', null, [['Charisma', 6, '', 1], ['Geschicklichkeit', 3, 'Feuerbällen und Fallen ausweichen', 1], ['Konstitution', 2, 'Gift aushalten, Konzentration halten'], ['Weisheit', 2, 'Bezauberung widerstehen, dabei mit Vorteil'], ['Intelligenz', 1, ''], ['Stärke', 0, '']]]
 ];
 
@@ -273,7 +273,7 @@ const RULES = [
     ['Verängstigt', 'Nachteil auf Angriffe und Attributswürfe, solange du die Quelle siehst. Du kannst nicht freiwillig näher heran.'],
     ['Liegend', 'Du kannst nur kriechen oder für die halbe Bewegung aufstehen. Deine Angriffe haben Nachteil. Angriffe auf dich: aus 1,5 m Vorteil, von weiter weg Nachteil.'],
     ['Handlungsunfähig', 'Keine Aktion, Bonusaktion oder Reaktion. Konzentration endet. Du kannst nicht sprechen.'],
-    ['Gepackt', 'Bewegung 0. Nachteil auf Angriffe gegen alle außer den, der dich packt. Befreien: Aktion, Athletik +1 oder Akrobatik +2.'],
+    ['Gepackt', 'Bewegung 0. Nachteil auf Angriffe gegen alle außer den, der dich packt. Befreien: Aktion, Athletik −1 oder Akrobatik +2.'],
     ['Festgesetzt', 'Bewegung 0. Angriffe auf dich haben Vorteil, deine Nachteil. Nachteil auf Geschicklichkeitsrettungswürfe.'],
     ['Vergiftet', 'Nachteil auf Angriffe und Attributswürfe.'],
     ['Blind', 'Du siehst nichts. Angriffe auf dich haben Vorteil, deine Nachteil.'],
